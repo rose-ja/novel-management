@@ -2804,6 +2804,11 @@
   padding-top: var(--space-3);
 }
 
+/* 添加一行是次要操作，保持按钮自身宽度，避免与输入框混淆。 */
+.location-relation-editor > .ui-button {
+  align-self: flex-start;
+}
+
 .location-relation-row,
 .character-location-row {
   display: grid;

@@ -56,7 +56,7 @@ test.describe("设置页备份", () => {
   });
 
   test("无作品时导出按钮禁用并说明原因", async ({ page }) => {
-    await page.route(/\/api\/v1\/works\?page=1&page_size=1$/, async (route) => {
+    await page.route(/\/api\/v1\/works\?page_size=1$/, async (route) => {
       await route.fulfill({ json: { items: [], page: 1, page_size: 1, total: 0 } });
     });
     await page.goto("/settings");

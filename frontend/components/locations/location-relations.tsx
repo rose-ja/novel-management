@@ -214,7 +214,7 @@ export function LocationRelations({
               <Select
                 aria-label={`${messages.locationCharactersTitle} ${index + 1}`}
                 value={row.characterID}
-                disabled={submitting || row.characterID !== ""}
+                disabled={submitting}
                 placeholder={messages.locationCharactersTitle}
                 options={characterOptions.filter(
                   (option) => option.value === row.characterID || !usedCharacterIDs.has(option.value),
@@ -326,7 +326,7 @@ export function LocationRelations({
               <Select
                 aria-label={`${messages.locationFactionsTitle} ${index + 1}`}
                 value={row.factionID}
-                disabled={submitting || row.factionID !== ""}
+                disabled={submitting}
                 placeholder={messages.locationFactionsTitle}
                 options={factionOptions.filter(
                   (option) => option.value === row.factionID || !usedFactionIDs.has(option.value),
